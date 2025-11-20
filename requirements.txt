@@ -1,0 +1,7 @@
+allensdk>=2.16.0
+trimesh>=4.0.0
+scikit-image>=0.21.0
+nibabel>=5.0.0
+numpy>=1.23
+pynrrd>=1.0.0
+pyvista>=0.42.0

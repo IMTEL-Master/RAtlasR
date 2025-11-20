@@ -1,0 +1,6 @@
+allen_cache
+waxholm_cache
+*.gii
+*.obj
+*.ply
+venv
